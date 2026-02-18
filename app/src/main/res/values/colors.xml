@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#8B5CF6</color>
+    <color name="colorPrimaryDark">#7C3AED</color> 
+    <color name="colorBackground">#0F172A</color> 
+    <color name="colorSurface">#1E293B</color> 
+    <color name="colorSurfaceVariant">#334155</color> 
+    <color name="textColorPrimary">#FFFFFF</color> 
+    <color name="textColorSecondary">#94A3B8</color> 
+    <color name="colorStatusInStock">#10B981</color>
+    <color name="colorStatusLowStock">#F59E0B</color>
+    <color name="colorAlert">#EF4444</color> 
+    <color name="colorEdit">#0EA5E9</color> 
+    <color name="colorStroke">#475569</color> 
+    <color name="colorStrokeSubtle">#334155</color> 
+
+    <!-- Legacy scaffold colors to satisfy theme references -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
